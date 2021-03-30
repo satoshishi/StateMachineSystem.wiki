@@ -46,3 +46,34 @@
 ```
 
 - 対象スクリプトをアタッチしたprefabを作成後、1.で作成したStateMachineParameterSettingsのStaetNodeSettingsのlistに対象Prefabをアタッチすることで、登録完了です。
+
+## 3. ServiceLocatorで管理するPrefabの作成
+
+- システム実行時にServiceLocatorで参照を管理するPrefabを作成する場合も、対象スクリプトをアタッチする必要があります。
+- まずServiceLocatorで管理する対象のスクリプトを作成し、prefabにアタッチします。
+- 次にServiceLocatorへ登録する際に必要になるInstallerスクリプトを作成、アタッチします。
+- InstallerスクリプトはIPrefabInstallerを継承し、大体以下のような記述になります。
+
+``` c#
+
+[RequireComponent(typeof(AnyScript))]
+public class AnyScriptInstaller : MonoBehaviour,IPrefabServiceInstaller
+{
+    public KeyValuePair<Type,object> Install()
+    {
+        return new KeyValuePair<Type, object>(
+            typeof(AnyScript),
+            GetComponent<AnyScript>()
+        );
+    }
+}
+
+```
+
+- 上記のスクリプトの場合、AnyScriptというTypeで登録しているため、ServiceLocatorからGetする場合は、ServiceLocator.Get<AnyScript>()という記述になります。
+- Interfaceによる型の隠蔽を行いたい場合は、typeofからTypeをしている部分に対象のInterfaceを指定することで、Getの型引数にInterfaceを指定できるようになります。
+- 対象スクリプトをアタッチしたprefabを作成後、1.で作成したStateMachineParameterSettingsのStaetParamterSettingsのlistに対象Prefabをアタッチすることで、登録完了です。
+
+## 4. StateMachineの作成
+
+- StateMachineに関しても手動で作成することは可能ですが、間違えがちなので[Editor拡張について]()の半自動でStateMachineを作成する方法を推奨します
