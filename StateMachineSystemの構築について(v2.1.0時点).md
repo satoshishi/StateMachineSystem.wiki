@@ -76,4 +76,4 @@ public class AnyScriptInstaller : MonoBehaviour,IPrefabServiceInstaller
 
 ## 4. StateMachineの作成
 
-- StateMachineに関しても手動で作成することは可能ですが、間違えがちなので[Editor拡張について](https://github.com/satoshishi/StateMachineSystem/wiki/Editor%E6%8B%A1%E5%BC%B5%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%28v2.1.0%E6%99%82%E7%82%B9%29/_edit#5-statemachine%E3%81%AE%E4%BD%9C%E6%88%90)の半自動でStateMachineを作成する方法を推奨します
+- StateMachineに関しても手動で作成することは可能ですが、間違えがちなので[Editor拡張について](https://github.com/satoshishi/StateMachineSystem/wiki/Editor%E6%8B%A1%E5%BC%B5%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6(v2.1.0%E6%99%82%E7%82%B9)#5-statemachine%E3%81%AE%E4%BD%9C%E6%88%90)の半自動でStateMachineを作成する方法を推奨します
