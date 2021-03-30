@@ -70,7 +70,7 @@ public class AnyScriptInstaller : MonoBehaviour,IPrefabServiceInstaller
 
 ```
 
-- 上記のスクリプトの場合、AnyScriptというTypeで登録しているため、ServiceLocatorからGetする場合は、ServiceLocator.Get<AnyScript>()という記述になります。
+- 上記のスクリプトの場合、AnyScriptというTypeで登録しているため、ServiceLocatorからGetする場合は、```ServiceLocator.Get<AnyScript>()```という記述になります。
 - Interfaceによる型の隠蔽を行いたい場合は、typeofからTypeをしている部分に対象のInterfaceを指定することで、Getの型引数にInterfaceを指定できるようになります。
 - 対象スクリプトをアタッチしたprefabを作成後、1.で作成したStateMachineParameterSettingsのStaetParamterSettingsのlistに対象Prefabをアタッチすることで、登録完了です。
 
