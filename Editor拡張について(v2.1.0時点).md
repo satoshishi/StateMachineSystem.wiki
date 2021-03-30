@@ -30,7 +30,7 @@
 
 ## 4. ServiceLocatorで管理するPrefabの作成
 
-- "2.作成する内容を選択する"というテキストの下のプルダウンから、StateNodeを選択してください。
+- "2.作成する内容を選択する"というテキストの下のプルダウンから、Serviceを選択してください。
 - StateNodeNameという欄に作成するスクリプト名を記入してください(Namespaceではありません)。
 - ServiceTypeNameという欄に、作成するスクリプトを参照するためのType名を記入してください(ServiceLocator.Get<T>の型引数となるTypeです)
 - ServiceScriptTemplateという欄に、Service_TempというTextAssetをアタッチしてください
@@ -41,3 +41,20 @@
 - 最後に2.で指定したStateMachineParameterSettingsに生成したprefabがアタッチされていれば、正常に生成が完了しています。
 
 ![スクリーンショット 2021-03-30 14 01 59](https://user-images.githubusercontent.com/20067832/112936646-2693ae80-9161-11eb-8e67-e2e549658d53.png)
+
+## 5. StateMachineの作成
+
+- "2.作成する内容を選択する"というテキストの下のプルダウンから、StateMachineを選択してください。
+- StateNodeNameという欄に作成するスクリプト名を記入してください(Namespace名にもなります)。
+- ScriptTemplateという欄に、StateMachineService_TempというTextAssetをアタッチしてください
+- FirstStateという欄に、一番最初に遷移して欲しい3.等の方法で作成したStateNodePrefabをアタッチしてください。- 緑色のpathボタンからスクリプトを作成するディレクトリ、黄色のpathボタンからprefabを作成するディレクトリを選択してください。
+- 緑色のスクリプトを生成するボタンを押下すると、スクリプトが生成されUnityエディタがローディングを始めます。LogErrorが出ていないかConsoleビューから確認してください。
+- 黄色のプレファブを生成するボタンを押下すると、プレファブが生成されます。
+- 生成したPrefabをシーンに配置し実行し、LogErrorが出力されない場合は、正常に構築ができています。
+
+![スクリーンショット 2021-03-30 14 09 32](https://user-images.githubusercontent.com/20067832/112937350-758e1380-9162-11eb-941d-e34991e158f6.png)
+
+- また実行した直後のConsoleビューを見たときに、指定したStateに遷移しているかが確認できます。
+
+![スクリーンショット 2021-03-30 14 15 47](https://user-images.githubusercontent.com/20067832/112937355-77f06d80-9162-11eb-8f25-a4ed74112936.png)
+
