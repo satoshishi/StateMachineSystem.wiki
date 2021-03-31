@@ -6,9 +6,9 @@
 
 <img width="613" alt="スクリーンショット 2021-03-30 12 35 53" src="https://user-images.githubusercontent.com/20067832/112930033-8afc4100-9154-11eb-8fb3-54a553d3ecee.png">
 
-- StateMachineParameterSettingsにはStateNodeと、ServiceLocatorで管理するスクリプトをアタッチしているPrefabをアタッチする枠が存在します。
+- StateMachineParameterSettingsにはStateNode群、最初に遷移させるStateNode、ServiceLocatorで管理するスクリプトをアタッチしているPrefabをアタッチする枠が存在します。
 
-<img width="424" alt="スクリーンショット 2021-03-30 12 37 49" src="https://user-images.githubusercontent.com/20067832/112930167-c434b100-9154-11eb-8526-bc87ec4714dc.png">
+![スクリーンショット 2021-03-31 13 53 56](https://user-images.githubusercontent.com/20067832/113092247-9882fb00-9228-11eb-8e83-a1deda20aa34.png)
 
 ## 2. StateNodeの作成
 - StateNodeはPrefabに対象スクリプトをアタッチした状態で管理します
