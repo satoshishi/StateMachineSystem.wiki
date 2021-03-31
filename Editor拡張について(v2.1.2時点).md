@@ -26,7 +26,7 @@
 - 黄色のプレファブを生成するボタンを押下すると、プレファブが生成されます。
 - 最後に2.で指定したStateMachineParameterSettingsに生成したprefabがアタッチされていれば、正常に生成が完了しています。
 
-<img width="661" alt="スクリーンショット 2021-03-30 13 32 32" src="https://user-images.githubusercontent.com/20067832/112934296-6d32da00-915c-11eb-840d-9a5418ce403c.png">
+![スクリーンショット 2021-03-31 13 56 54](https://user-images.githubusercontent.com/20067832/113092550-29f26d00-9229-11eb-9400-d273e27159cd.png)
 
 ## 4. ServiceLocatorで管理するPrefabの作成
 
@@ -40,7 +40,7 @@
 - 黄色のプレファブを生成するボタンを押下すると、プレファブが生成されます。
 - 最後に2.で指定したStateMachineParameterSettingsに生成したprefabがアタッチされていれば、正常に生成が完了しています。
 
-![スクリーンショット 2021-03-30 14 01 59](https://user-images.githubusercontent.com/20067832/112936646-2693ae80-9161-11eb-8e67-e2e549658d53.png)
+![スクリーンショット 2021-03-31 13 57 10](https://user-images.githubusercontent.com/20067832/113092555-2bbc3080-9229-11eb-901e-09c912329bf6.png)
 
 ## 5. StateMachineの作成
 
@@ -52,7 +52,7 @@
 - 黄色のプレファブを生成するボタンを押下すると、プレファブが生成されます。
 - 生成したPrefabをシーンに配置し実行し、LogErrorが出力されない場合は、正常に構築ができています。
 
-![スクリーンショット 2021-03-30 14 09 32](https://user-images.githubusercontent.com/20067832/112937350-758e1380-9162-11eb-941d-e34991e158f6.png)
+![スクリーンショット 2021-03-31 13 57 19](https://user-images.githubusercontent.com/20067832/113092559-2c54c700-9229-11eb-97b4-00b3a520dfa3.png)
 
 - また実行した直後のConsoleビューを見たときに、指定したStateに遷移しているかが確認できます。
 
