@@ -18,25 +18,29 @@
 
     public class AnyState : MonoBehaviour, IStateNodeService
     {
-        public IServiceLocator Services{get{return services;}}
-        private IServiceLocator services = null;
+        public IStateMachineService StateMachine{get;}
+        public IStateMachineService stateMachine = null;
 
-        // このStateスクリプトを初期化するタイミングで一度だけ呼ばれます。このタイミングでIServiceLocatorへのアクセスが可能になります
-        // このメソッドが一番最初に呼びされます
-        public void Initialize(IServiceLocator _services)
+        public void Initialize(IStateMachineService stateMachine)
         {
-            this.services = _services;
+            this.stateMachine = stateMachine;
         }
 
-        // IStateMachine.UpdateState<T>()で、このStateに遷移を要請されると、このメソッドが実行されます
-        // fromにはこのstateの前にOnEnterを実行していたIStateNodeServiceが代入されています
+        public void Initialize()
+        {
+
+        }
+
+        public void TransitionTest()
+        {
+
+        }
+
         public void OnEnter(IStateNodeService from)
         {
-            
+
         }
 
-　　　　　// IStateMachine.UpdateState<T>()で、別のStateへの遷移が要請されると、このメソッドが呼び出されます
-        // toにはOnExitを実行した後にOnEnterが呼びだされるIStateNodeServiceが代入されています
         public void OnExit(IStateNodeService to)
         {
 
