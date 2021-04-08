@@ -16,29 +16,16 @@
 
 ``` c#
 
-    public class AnyState : MonoBehaviour, IStateNodeService
+     public class AnyState : MonoBehaviour, IStateNodeService
     {
-        public IStateMachineService StateMachine{get;}
-        public IStateMachineService stateMachine = null;
-
-        public void Initialize(IStateMachineService stateMachine)
-        {
-            this.stateMachine = stateMachine;
-        }
-
         public void Initialize()
-        {
-
-        }
-
-        public void TransitionTest()
         {
 
         }
 
         public void OnEnter(IStateNodeService from)
         {
-
+            
         }
 
         public void OnExit(IStateNodeService to)
