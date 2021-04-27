@@ -74,3 +74,8 @@ public class AnyService : IService
 - OnInstalledというUnityEventに登録することで、確実にServiceLocatorへの登録が完了した後のタイミングで処理を実行することができます。
 
 ![p3](https://user-images.githubusercontent.com/20067832/116187500-9b5a0880-a760-11eb-9384-6fcdadf9cea0.png)
+
+### その他のInstanceの登録処理について
+
+- その他のMonoBehaviourを継承していないクラス等の登録処理に関しては、Installer.csのInstall_Instance関数内で記述することを推奨します。
+- またInstaller.csのInstall_Instanceに直接記述することも可能ですが、Installerクラスを継承したスクリプトを作成し、そちらでOverrideして実装記述することを推奨します。
