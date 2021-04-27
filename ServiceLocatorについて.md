@@ -38,6 +38,7 @@ ServiceLocator.Get<IInfo>();
 - StateMachineのPrefabにはInstallerスクリプトがアタッチされており、このスクリプトから実行直後から必要になるPrefabやインスタンスの登録処理が実行されます。
 - またInstallerの処理はStateMachineやStateNodeの初期化処理よりも先に実行されます。
 - Installerの処理はDefaultExecutionOrder-9999のAwakeで実行されます。
+- Installerの処理の中で、StateMachine(IStateMachineServiceで登録)とStateNodeList(IStateNodeListで登録)をServiceLocatorへ登録します。
 
 ### Installerの処理から全体初期化までのながれ
 
