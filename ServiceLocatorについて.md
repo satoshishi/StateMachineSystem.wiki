@@ -67,3 +67,9 @@ public class AnyService : IService
 - またこちらに関しても、GameObjectにアタッチされているScriptにAutoRegistOnPrefabScriptAttributeを付与する必要があります。
 
 ![p2](https://user-images.githubusercontent.com/20067832/116186869-68fbdb80-a75f-11eb-917a-caa0c2883982.png)
+
+### Install処理後にコールバックを受け取る
+
+- OnInstalledというUnityEventに登録することで、確実にServiceLocatorへの登録が完了した後のタイミングで処理を実行することができます。
+
+![p3](https://user-images.githubusercontent.com/20067832/116187500-9b5a0880-a760-11eb-9384-6fcdadf9cea0.png)
