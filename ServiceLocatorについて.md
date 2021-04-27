@@ -1,1 +1,62 @@
-hoge
+![p2](https://user-images.githubusercontent.com/20067832/116179555-88d8d280-a752-11eb-9fb6-24a09bdaff0b.png)
+
+## ServiceLocatorについて
+
+- 各インスタンスの取得する方法としてServiceLocatorを採用しています。
+- ServiceLocatorはStaticクラスです。
+
+## ServiceLocatorへの登録
+
+- ServiceLocatorへの登録はRegister関数を呼び出します。
+
+``` c#
+
+public interface IInfo
+{
+}
+
+public class AnyInfo : IInfo
+{
+}
+
+ServiceLocator.Register<IInfo>(new AnyInfo());
+
+```
+
+# ServiceLocatorから取得
+
+- ServiceLocatorからの取得はGet関数を呼び出します。
+
+``` c#
+
+ServiceLocator.Get<IInfo>();
+
+```
+
+## Installerについて
+
+- StateMachineのPrefabにはInstallerスクリプトがアタッチされており、このスクリプトから実行直後から必要になるPrefabやインスタンスの登録処理が実行されます。
+- またInstallerの処理はStateMachineやStateNodeの初期化処理よりも先に実行されます。
+- Installerの処理はDefaultExecutionOrder-9999のAwakeで実行されます。
+
+### Installerの処理から全体初期化までのながれ
+
+![initSTM_seq](https://user-images.githubusercontent.com/20067832/116184272-65b22100-a75a-11eb-86fa-b02cdb27542d.png)
+
+### PrefabをInstallerへ登録する
+
+- StateMachineのPrefabにアタッチされているInstallerスクリプトにはPrefab Settings(Scriptable Object)がアタッチされているので、そのSettingsのGameObjectListに対象Prefabをアタッチすることで、登録することができます。
+
+![p1](https://user-images.githubusercontent.com/20067832/116185272-369caf00-a75c-11eb-8aa7-cbcb3c64eb8a.png)
+
+- また対象PrefabにアタッチされているスクリプトにはAutoRegistOnPrefabScriptAttributeが付与されている必要があり、引数TypeをキーとしてInstallerはServiceLocatorへ登録処理を実行します
+
+```c#
+
+[AutoRegistOnPrefabScript(typeof(IService))]
+public class AnyService : IService
+{
+
+}
+
+```
