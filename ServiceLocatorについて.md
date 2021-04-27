@@ -60,3 +60,10 @@ public class AnyService : IService
 }
 
 ```
+
+### ヒエラルキーのオブジェクトをInstallerへ登録する
+
+- AutoInstallHierarcyObjectに対象GameObjectをアタッチすることで、登録することができます。
+- またこちらに関しても、GameObjectにアタッチされているScriptにAutoRegistOnPrefabScriptAttributeを付与する必要があります。
+
+![p2](https://user-images.githubusercontent.com/20067832/116186869-68fbdb80-a75f-11eb-917a-caa0c2883982.png)
